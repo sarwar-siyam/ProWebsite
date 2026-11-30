@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" role="img" aria-label="Schaubild: Sternschema der Stellenanzeigen">
+<style>
+  .bg{fill:#ffffff} .box{fill:#f5f7fa;stroke:#cbd5e1;stroke-width:1.5}
+  .t{fill:#0f172a;font:700 17px Inter,Arial,sans-serif} .s{fill:#475569;font:500 13.5px Inter,Arial,sans-serif}
+  .cap{fill:#475569;font:600 13px Inter,Arial,sans-serif;letter-spacing:.04em}
+  .arrow{stroke:#94a3b8;stroke-width:2.2;fill:none} .head{fill:#94a3b8}
+  .band{fill:#eff4ff;stroke:#bfdbfe} .bandt{fill:#1d4ed8;font:600 14px Inter,Arial,sans-serif}
+  .bar{fill:#2563eb} .bar2{fill:#93c5fd} .lbl{fill:#0f172a;font:600 14px Inter,Arial,sans-serif}
+  .val{fill:#0f172a;font:700 14px Inter,Arial,sans-serif} .grid{stroke:#e2e8f0}
+  .title{fill:#0f172a;font:800 18px Inter,Arial,sans-serif} .note{fill:#64748b;font:500 12.5px Inter,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0b1120} .box{fill:#111827;stroke:#334155} .t,.lbl,.val,.title{fill:#e5e7eb} .s,.cap,.note{fill:#9ca3af}
+    .arrow{stroke:#64748b} .head{fill:#64748b} .band{fill:#172554;stroke:#1e3a8a} .bandt{fill:#93c5fd}
+    .bar{fill:#60a5fa} .bar2{fill:#1e40af} .grid{stroke:#1f2937}
+  }
+</style>
+<rect class="bg" width="1200" height="248" rx="16"/>
+<text class="cap" x="28" y="38">SCHAUBILD: STERNSCHEMA DER STELLENANZEIGEN</text>
+<rect class="box" x="28.0" y="64" width="260.5" height="150" rx="12"/>
+<text class="t" x="44.0" y="102">company_dim</text>
+<text class="s" x="44.0" y="130">Arbeitgeber</text>
+<line class="arrow" x1="293.5" y1="139.0" x2="313.5" y2="139.0"/>
+<polygon class="head" points="317.5,139.0 309.5,133.0 309.5,145.0"/>
+<rect class="box" x="322.5" y="64" width="260.5" height="150" rx="12"/>
+<rect x="322.5" y="64" width="260.5" height="6" rx="3" fill="#d4a017"/>
+<text class="t" x="338.5" y="102">job_postings_fact</text>
+<text class="s" x="338.5" y="130">Stellenanzeigen:</text>
+<text class="s" x="338.5" y="152">Titel, Ort, Remote,</text>
+<text class="s" x="338.5" y="174">Gehalt, Datum</text>
+<line class="arrow" x1="588.0" y1="139.0" x2="608.0" y2="139.0"/>
+<polygon class="head" points="612.0,139.0 604.0,133.0 604.0,145.0"/>
+<rect class="box" x="617.0" y="64" width="260.5" height="150" rx="12"/>
+<rect x="617.0" y="64" width="260.5" height="6" rx="3" fill="#94a3b8"/>
+<text class="t" x="633.0" y="102">skills_job_dim</text>
+<text class="s" x="633.0" y="130">Brückentabelle</text>
+<text class="s" x="633.0" y="152">Anzeige ↔ Skill (n:m)</text>
+<line class="arrow" x1="882.5" y1="139.0" x2="902.5" y2="139.0"/>
+<polygon class="head" points="906.5,139.0 898.5,133.0 898.5,145.0"/>
+<rect class="box" x="911.5" y="64" width="260.5" height="150" rx="12"/>
+<text class="t" x="927.5" y="102">skills_dim</text>
+<text class="s" x="927.5" y="130">Skills &amp;</text>
+<text class="s" x="927.5" y="152">Skill-Kategorie</text>
+</svg>

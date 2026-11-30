@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abrechnungsplattform: Aktualisierung von 4 Stunden auf 5 Minuten – Projekt von Siyam Aghbar</title>
+  <meta name="description" content="Neuaufbau einer überlasteten Power-BI-Lösung als Lakehouse mit Azure Data Factory, ADLS Gen2 und Azure Databricks (Delta Live Tables).">
+  <link rel="canonical" href="https://sarwar-siyam.github.io/ProWebsite/projekte/abrechnungsplattform.html">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Abrechnungsplattform: Aktualisierung von 4 Stunden auf 5 Minuten – Projekt von Siyam Aghbar">
+  <meta property="og:description" content="Neuaufbau einer überlasteten Power-BI-Lösung als Lakehouse mit Azure Data Factory, ADLS Gen2 und Azure Databricks (Delta Live Tables).">
+  <meta property="og:url" content="https://sarwar-siyam.github.io/ProWebsite/projekte/abrechnungsplattform.html">
+  <meta property="og:image" content="https://sarwar-siyam.github.io/ProWebsite/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sarwar-siyam.github.io/ProWebsite/og-image.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=20261130">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Siyam Aghbar</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptmenue">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menü</span>
+      </button>
+      <nav id="hauptmenue" class="nav-menu" aria-label="Hauptnavigation">
+        <a href="../index.html">Start</a>
+        <a href="../projekte.html" aria-current="page">Projekte</a>
+        <a href="../leistungen.html">Leistungen</a>
+        <a href="../arbeitgeber.html">Für Arbeitgeber</a>
+        <a href="../ueber-mich.html">Über mich</a>
+        <a href="../kontakt.html">Kontakt</a>
+        <a href="../assets/Lebenslauf_Siyam_Aghbar.pdf" class="btn btn-primary btn-sm nav-cv">Lebenslauf (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-hero project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../index.html">Start</a> / <a href="../projekte.html">Projekte</a> / <span>Data Engineering · Lakehouse</span></nav>
+        <p class="eyebrow">Data Engineering · Lakehouse</p>
+        <h1>Abrechnungsplattform: Aktualisierung von 4 Stunden auf 5 Minuten</h1>
+        <p class="lead">Neuaufbau einer überlasteten Power-BI-Lösung als Lakehouse mit Azure Data Factory, ADLS Gen2 und Azure Databricks (Delta Live Tables).</p>
+      </div>
+    </section>
+
+    <section class="section project">
+      <div class="container">
+        <figure class="figure figure-main"><img src="../assets/projekte/abrechnung-architektur.svg" alt="Architektur: Quellen, Azure Data Factory, Data Flows, Azure Databricks mit Delta Live Tables und Power BI" width="1200" height="320"><figcaption>Schaubild: Architektur: Quellen, Azure Data Factory, Data Flows, Azure Databricks mit Delta Live Tables und Power BI</figcaption></figure>
+      </div>
+      <div class="container project-grid">
+        <div class="project-main">
+          <section class="prose-block"><h2>Ausgangslage</h2><p>Das bestehende Power-BI-Modell verarbeitete alle Abrechnungsdaten selbst. Mit wachsenden Datenmengen wurde es zu langsam: Eine Aktualisierung dauerte rund vier Stunden und blockierte die tägliche Arbeit mit den Berichten.</p></section>
+          <section class="prose-block"><h2>Ziel</h2><p>Die rechenintensive Datenaufbereitung aus Power BI herauslösen, in eine skalierbare Datenplattform verlagern und die Aktualisierung vollständig automatisieren.</p></section>
+          <section class="prose-block"><h2>Lösung: mehrschichtige Lakehouse-Architektur</h2><ol class="steps-list"><li><strong>Ingestion:</strong> Azure Data Factory lädt die Quelldaten aus CSV-Dateien, SharePoint und SQL Server per Pipeline in den Data Lake (ADLS Gen2).</li><li><strong>Transformation:</strong> Mapping Data Flows bringen die Daten in die benötigte Struktur und legen sie als Parquet im Data Lake ab.</li><li><strong>Veredelung:</strong> In Azure Databricks setzen Delta Live Tables die finalen Transformationen um – nach dem Prinzip der Medallion-Architektur.</li><li><strong>Reporting:</strong> Power BI liest nur noch die fertigen Tabellen; das Datenmodell muss nichts mehr selbst berechnen.</li><li><strong>Orchestrierung &amp; Betrieb:</strong> tägliche Trigger in ADF, Databricks Jobs und Pipelines sowie automatische Notebook-Ausführung – mit Monitoring und Alerting.</li></ol></section>
+          <section class="prose-block"><h2>Mein Beitrag</h2><ul class="check-list"><li>Datenintegration aus CSV, SharePoint und SQL Server mit Azure Data Factory aufgebaut</li><li>Transformationen mit Data Flows umgesetzt und Daten als Parquet im Data Lake abgelegt</li><li>Finale Transformationen mit Delta Live Tables in Azure Databricks entwickelt</li><li>Tägliche Aktualisierung automatisiert: Trigger, Databricks Jobs & Pipelines, Notebooks</li><li>Power-BI-Anbindung auf die fertigen Tabellen umgestellt</li></ul></section>
+
+        </div>
+        <aside class="project-side">
+          <div class="result-box">
+            <p class="result-number">–98 %</p>
+            <p>Aktualisierungszeit: von 4 Stunden auf 5 Minuten – täglich automatisiert, mit Monitoring und Alerting.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Rolle</dt><dd>Business Data Analyst / Data Engineer</dd></div>
+            <div><dt>Kontext</dt><dd>IT-Beratung · Kundenprojekt (anonymisiert)</dd></div>
+            <div><dt>Technologien</dt><dd><ul class="tags"><li>Azure Data Factory</li><li>Mapping Data Flows</li><li>ADLS Gen2</li><li>Parquet</li><li>Azure Databricks</li><li>Delta Live Tables</li><li>Delta Lake</li><li>Databricks Jobs</li><li>Power BI</li><li>Monitoring & Alerting</li></ul></dd></div>
+          </dl>
+          
+        </aside>
+      </div>
+    </section>
+
+    <nav class="container project-nav" aria-label="Weitere Projekte">
+      <a href="datenbereinigung.html"><span>← Vorheriges Projekt</span>Datenbereinigung von Immobiliendaten in SQL Server</a>
+      <a href="zeiterfassung.html" class="next"><span>Nächstes Projekt →</span>Zeiterfassungs-Reporting mit hierarchischer Row-Level Security</a>
+    </nav>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div><h2>Interesse an einer ähnlichen Lösung?</h2><p>Sprechen Sie mich an – für ein Projekt oder eine Stelle in Ihrem Datenteam.</p></div>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="../kontakt.html">Kontakt aufnehmen</a>
+          <a class="btn btn-outline-light" href="../assets/Lebenslauf_Siyam_Aghbar.pdf">Lebenslauf (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name">Siyam Aghbar</p>
+        <p>Data Engineer · Azure Databricks, Microsoft Fabric &amp; Power BI<br>Frankfurt / Rhein-Main</p>
+      </div>
+      <nav class="footer-col" aria-label="Seiten">
+        <a href="../projekte.html">Projekte</a>
+        <a href="../leistungen.html">Leistungen</a>
+        <a href="../arbeitgeber.html">Für Arbeitgeber</a>
+        <a href="../ueber-mich.html">Über mich</a>
+        <a href="../kontakt.html">Kontakt</a>
+      </nav>
+      <nav class="footer-col" aria-label="Rechtliches und Profile">
+        <a href="../impressum.html">Impressum</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="https://www.linkedin.com/in/siyam-aghbar-1a1a46248/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sarwar-siyam" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">© 2026 Siyam Aghbar</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('hauptmenue');
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('open', !open);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 366" role="img" aria-label="Die gefragtesten Skills für Data Analysts (Remote-Stellen)">
+<style>
+  .bg{fill:#ffffff} .box{fill:#f5f7fa;stroke:#cbd5e1;stroke-width:1.5}
+  .t{fill:#0f172a;font:700 17px Inter,Arial,sans-serif} .s{fill:#475569;font:500 13.5px Inter,Arial,sans-serif}
+  .cap{fill:#475569;font:600 13px Inter,Arial,sans-serif;letter-spacing:.04em}
+  .arrow{stroke:#94a3b8;stroke-width:2.2;fill:none} .head{fill:#94a3b8}
+  .band{fill:#eff4ff;stroke:#bfdbfe} .bandt{fill:#1d4ed8;font:600 14px Inter,Arial,sans-serif}
+  .bar{fill:#2563eb} .bar2{fill:#93c5fd} .lbl{fill:#0f172a;font:600 14px Inter,Arial,sans-serif}
+  .val{fill:#0f172a;font:700 14px Inter,Arial,sans-serif} .grid{stroke:#e2e8f0}
+  .title{fill:#0f172a;font:800 18px Inter,Arial,sans-serif} .note{fill:#64748b;font:500 12.5px Inter,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0b1120} .box{fill:#111827;stroke:#334155} .t,.lbl,.val,.title{fill:#e5e7eb} .s,.cap,.note{fill:#9ca3af}
+    .arrow{stroke:#64748b} .head{fill:#64748b} .band{fill:#172554;stroke:#1e3a8a} .bandt{fill:#93c5fd}
+    .bar{fill:#60a5fa} .bar2{fill:#1e40af} .grid{stroke:#1f2937}
+  }
+</style>
+<rect class="bg" width="1200" height="366" rx="16"/>
+<text class="title" x="28" y="46">Die gefragtesten Skills für Data Analysts (Remote-Stellen)</text>
+<text class="lbl" x="314" y="107" text-anchor="end">SQL</text>
+<rect class="bar" x="328" y="88" width="674.0" height="28" rx="6"/>
+<text class="val" x="1014.0" y="107">7.291</text>
+<text class="lbl" x="314" y="153" text-anchor="end">Excel</text>
+<rect class="bar" x="328" y="134" width="426.3" height="28" rx="6"/>
+<text class="val" x="766.3" y="153">4.611</text>
+<text class="lbl" x="314" y="199" text-anchor="end">Python</text>
+<rect class="bar" x="328" y="180" width="400.3" height="28" rx="6"/>
+<text class="val" x="740.3" y="199">4.330</text>
+<text class="lbl" x="314" y="245" text-anchor="end">Tableau</text>
+<rect class="bar" x="328" y="226" width="346.2" height="28" rx="6"/>
+<text class="val" x="686.2" y="245">3.745</text>
+<text class="lbl" x="314" y="291" text-anchor="end">Power BI</text>
+<rect class="bar" x="328" y="272" width="241.2" height="28" rx="6"/>
+<text class="val" x="581.2" y="291">2.609</text>
+<text class="note" x="28" y="344">Anzahl Stellenanzeigen je Skill · Ergebnis meiner PostgreSQL-Abfrage</text>
+</svg>

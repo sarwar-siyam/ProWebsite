@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zeiterfassungs-Reporting mit hierarchischer Row-Level Security – Projekt von Siyam Aghbar</title>
+  <meta name="description" content="Power-BI-Lösung für ein operatives Team: Arbeitszeiten, Abwesenheiten, Pausenregeln und Soll-Stunden – jede Person sieht nur, wofür sie berechtigt ist">
+  <link rel="canonical" href="https://sarwar-siyam.github.io/ProWebsite/projekte/zeiterfassung.html">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Zeiterfassungs-Reporting mit hierarchischer Row-Level Security – Projekt von Siyam Aghbar">
+  <meta property="og:description" content="Power-BI-Lösung für ein operatives Team: Arbeitszeiten, Abwesenheiten, Pausenregeln und Soll-Stunden – jede Person sieht nur, wofür sie berechtigt ist">
+  <meta property="og:url" content="https://sarwar-siyam.github.io/ProWebsite/projekte/zeiterfassung.html">
+  <meta property="og:image" content="https://sarwar-siyam.github.io/ProWebsite/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sarwar-siyam.github.io/ProWebsite/og-image.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=20261130">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Siyam Aghbar</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptmenue">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menü</span>
+      </button>
+      <nav id="hauptmenue" class="nav-menu" aria-label="Hauptnavigation">
+        <a href="../index.html">Start</a>
+        <a href="../projekte.html" aria-current="page">Projekte</a>
+        <a href="../leistungen.html">Leistungen</a>
+        <a href="../arbeitgeber.html">Für Arbeitgeber</a>
+        <a href="../ueber-mich.html">Über mich</a>
+        <a href="../kontakt.html">Kontakt</a>
+        <a href="../assets/Lebenslauf_Siyam_Aghbar.pdf" class="btn btn-primary btn-sm nav-cv">Lebenslauf (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-hero project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../index.html">Start</a> / <a href="../projekte.html">Projekte</a> / <span>Power BI · Row-Level Security</span></nav>
+        <p class="eyebrow">Power BI · Row-Level Security</p>
+        <h1>Zeiterfassungs-Reporting mit hierarchischer Row-Level Security</h1>
+        <p class="lead">Power-BI-Lösung für ein operatives Team: Arbeitszeiten, Abwesenheiten, Pausenregeln und Soll-Stunden – jede Person sieht nur, wofür sie berechtigt ist.</p>
+      </div>
+    </section>
+
+    <section class="section project">
+      <div class="container">
+        <figure class="figure figure-main"><img src="../assets/projekte/zeiterfassung-architektur.svg" alt="Ablauf: SQL Server, Power Query, Datenmodell, DAX-Kennzahlen und Power-BI-App mit Row-Level Security" width="1200" height="320"><figcaption>Schaubild: Ablauf: SQL Server, Power Query, Datenmodell, DAX-Kennzahlen und Power-BI-App mit Row-Level Security</figcaption></figure>
+      </div>
+      <div class="container project-grid">
+        <div class="project-main">
+          <section class="prose-block"><h2>Ausgangslage</h2><p>Das operative Team brauchte einen verlässlichen Überblick über die Zeiterfassung: Wer hat wann wie lange gearbeitet, wer hatte Urlaub oder war krank, wurden die Pausenregeln eingehalten und das Soll erbracht – und an welchen Tagen fehlt eine Erfassung?</p></section>
+          <section class="prose-block"><h2>Lösung</h2><ol class="steps-list"><li><strong>Datenanbindung:</strong> Zeiterfassungsdaten aus SQL Server in Power BI geladen.</li><li><strong>Aufbereitung:</strong> Bereinigung und Transformation in Power Query – was dort sinnvoll ist, passiert dort; die Logik für Kennzahlen liegt in DAX.</li><li><strong>Datenmodell:</strong> sauberes Modell als Grundlage für alle Auswertungen.</li><li><strong>Kennzahlen (DAX):</strong> Ist-Zeit gegenüber Tages- und Wochensoll, Mehrarbeit, Einhaltung der Pausenregeln, Urlaub und Krankheit sowie vergessene Erfassungstage.</li><li><strong>Berechtigungen:</strong> hierarchische Row-Level Security – Führungskräfte sehen ausschließlich die Daten ihres Bereichs.</li><li><strong>Verteilung:</strong> Veröffentlichung über eine Power-BI-App mit Berechtigungskonzept.</li></ol></section>
+          <section class="prose-block"><h2>Mein Beitrag</h2><ul class="check-list"><li>Daten aus SQL Server angebunden, in Power Query bereinigt und modelliert</li><li>Kennzahlen zu Soll/Ist, Mehrarbeit, Pausenregeln und fehlenden Erfassungen in DAX entwickelt</li><li>Hierarchische Row-Level Security konzipiert und umgesetzt</li><li>Bericht als Power-BI-App mit Berechtigungen veröffentlicht</li></ul></section>
+
+        </div>
+        <aside class="project-side">
+          <div class="result-box">
+            <p class="result-number">1 Bericht</p>
+            <p>für Arbeitszeiten, Urlaub, Krankheit, Pausenregeln und Soll/Ist – DSGVO-konform über hierarchische Row-Level Security.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Rolle</dt><dd>Business Data Analyst / Data Engineer</dd></div>
+            <div><dt>Kontext</dt><dd>IT-Beratung · Kundenprojekt (anonymisiert)</dd></div>
+            <div><dt>Technologien</dt><dd><ul class="tags"><li>Power BI</li><li>SQL Server</li><li>Power Query (M)</li><li>Datenmodellierung</li><li>DAX</li><li>Row-Level Security</li><li>Power BI Apps</li></ul></dd></div>
+          </dl>
+          
+        </aside>
+      </div>
+    </section>
+
+    <nav class="container project-nav" aria-label="Weitere Projekte">
+      <a href="abrechnungsplattform.html"><span>← Vorheriges Projekt</span>Abrechnungsplattform: Aktualisierung von 4 Stunden auf 5 Minuten</a>
+      <a href="mitglieder-reporting.html" class="next"><span>Nächstes Projekt →</span>Bundesweites Mitglieder-Reporting mit Geo-Heatmaps</a>
+    </nav>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div><h2>Interesse an einer ähnlichen Lösung?</h2><p>Sprechen Sie mich an – für ein Projekt oder eine Stelle in Ihrem Datenteam.</p></div>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="../kontakt.html">Kontakt aufnehmen</a>
+          <a class="btn btn-outline-light" href="../assets/Lebenslauf_Siyam_Aghbar.pdf">Lebenslauf (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name">Siyam Aghbar</p>
+        <p>Data Engineer · Azure Databricks, Microsoft Fabric &amp; Power BI<br>Frankfurt / Rhein-Main</p>
+      </div>
+      <nav class="footer-col" aria-label="Seiten">
+        <a href="../projekte.html">Projekte</a>
+        <a href="../leistungen.html">Leistungen</a>
+        <a href="../arbeitgeber.html">Für Arbeitgeber</a>
+        <a href="../ueber-mich.html">Über mich</a>
+        <a href="../kontakt.html">Kontakt</a>
+      </nav>
+      <nav class="footer-col" aria-label="Rechtliches und Profile">
+        <a href="../impressum.html">Impressum</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="https://www.linkedin.com/in/siyam-aghbar-1a1a46248/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sarwar-siyam" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">© 2026 Siyam Aghbar</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('hauptmenue');
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('open', !open);
+      });
+    })();
+  </script>
+</body>
+</html>

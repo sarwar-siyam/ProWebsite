@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Schaubild: Architektur der Abrechnungsplattform">
+<style>
+  .bg{fill:#ffffff} .box{fill:#f5f7fa;stroke:#cbd5e1;stroke-width:1.5}
+  .t{fill:#0f172a;font:700 17px Inter,Arial,sans-serif} .s{fill:#475569;font:500 13.5px Inter,Arial,sans-serif}
+  .cap{fill:#475569;font:600 13px Inter,Arial,sans-serif;letter-spacing:.04em}
+  .arrow{stroke:#94a3b8;stroke-width:2.2;fill:none} .head{fill:#94a3b8}
+  .band{fill:#eff4ff;stroke:#bfdbfe} .bandt{fill:#1d4ed8;font:600 14px Inter,Arial,sans-serif}
+  .bar{fill:#2563eb} .bar2{fill:#93c5fd} .lbl{fill:#0f172a;font:600 14px Inter,Arial,sans-serif}
+  .val{fill:#0f172a;font:700 14px Inter,Arial,sans-serif} .grid{stroke:#e2e8f0}
+  .title{fill:#0f172a;font:800 18px Inter,Arial,sans-serif} .note{fill:#64748b;font:500 12.5px Inter,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0b1120} .box{fill:#111827;stroke:#334155} .t,.lbl,.val,.title{fill:#e5e7eb} .s,.cap,.note{fill:#9ca3af}
+    .arrow{stroke:#64748b} .head{fill:#64748b} .band{fill:#172554;stroke:#1e3a8a} .bandt{fill:#93c5fd}
+    .bar{fill:#60a5fa} .bar2{fill:#1e40af} .grid{stroke:#1f2937}
+  }
+</style>
+<rect class="bg" width="1200" height="300" rx="16"/>
+<text class="cap" x="28" y="38">SCHAUBILD: ARCHITEKTUR DER ABRECHNUNGSPLATTFORM</text>
+<rect class="box" x="28.0" y="64" width="201.6" height="150" rx="12"/>
+<text class="t" x="44.0" y="102">Quellen</text>
+<text class="s" x="44.0" y="130">CSV-Dateien</text>
+<text class="s" x="44.0" y="152">SharePoint</text>
+<text class="s" x="44.0" y="174">SQL Server</text>
+<line class="arrow" x1="234.6" y1="139.0" x2="254.6" y2="139.0"/>
+<polygon class="head" points="258.6,139.0 250.6,133.0 250.6,145.0"/>
+<rect class="box" x="263.6" y="64" width="201.6" height="150" rx="12"/>
+<rect x="263.6" y="64" width="201.6" height="6" rx="3" fill="#b0753c"/>
+<text class="t" x="279.6" y="102">Azure Data Factory</text>
+<text class="s" x="279.6" y="130">Pipelines &amp; Trigger</text>
+<text class="s" x="279.6" y="152">Ingestion in den</text>
+<text class="s" x="279.6" y="174">Data Lake</text>
+<line class="arrow" x1="470.2" y1="139.0" x2="490.2" y2="139.0"/>
+<polygon class="head" points="494.2,139.0 486.2,133.0 486.2,145.0"/>
+<rect class="box" x="499.2" y="64" width="201.6" height="150" rx="12"/>
+<rect x="499.2" y="64" width="201.6" height="6" rx="3" fill="#94a3b8"/>
+<text class="t" x="515.2" y="102">Data Flows</text>
+<text class="s" x="515.2" y="130">Transformation</text>
+<text class="s" x="515.2" y="152">Ablage als Parquet</text>
+<text class="s" x="515.2" y="174">in ADLS Gen2</text>
+<line class="arrow" x1="705.8" y1="139.0" x2="725.8" y2="139.0"/>
+<polygon class="head" points="729.8,139.0 721.8,133.0 721.8,145.0"/>
+<rect class="box" x="734.8" y="64" width="201.6" height="150" rx="12"/>
+<rect x="734.8" y="64" width="201.6" height="6" rx="3" fill="#d4a017"/>
+<text class="t" x="750.8" y="102">Azure Databricks</text>
+<text class="s" x="750.8" y="130">Delta Live Tables</text>
+<text class="s" x="750.8" y="152">finale Transformation</text>
+<text class="s" x="750.8" y="174">Jobs &amp; Notebooks</text>
+<line class="arrow" x1="941.4" y1="139.0" x2="961.4" y2="139.0"/>
+<polygon class="head" points="965.4,139.0 957.4,133.0 957.4,145.0"/>
+<rect class="box" x="970.4" y="64" width="201.6" height="150" rx="12"/>
+<rect x="970.4" y="64" width="201.6" height="6" rx="3" fill="#2563eb"/>
+<text class="t" x="986.4" y="102">Power BI</text>
+<text class="s" x="986.4" y="130">Datenmodell liest</text>
+<text class="s" x="986.4" y="152">nur fertige Tabellen</text>
+<text class="s" x="986.4" y="174">→ 5 Min. Refresh</text>
+<rect class="band" x="28" y="236" width="1144" height="46" rx="10"/>
+<text class="bandt" x="46" y="265">Orchestrierung: tägliche ADF-Trigger · Databricks Jobs &amp; Pipelines · automatische Notebook-Ausführung · Monitoring &amp; Alerting</text>
+</svg>

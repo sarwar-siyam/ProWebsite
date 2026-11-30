@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explorative Analyse weltweiter COVID-19-Daten – Projekt von Siyam Aghbar</title>
+  <meta name="description" content="Infektionsraten, Sterblichkeit und Impffortschritt nach Land und Kontinent – mit Aggregationen, CTEs und Window Functions in SQL Server.">
+  <link rel="canonical" href="https://sarwar-siyam.github.io/ProWebsite/projekte/covid-analyse.html">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Explorative Analyse weltweiter COVID-19-Daten – Projekt von Siyam Aghbar">
+  <meta property="og:description" content="Infektionsraten, Sterblichkeit und Impffortschritt nach Land und Kontinent – mit Aggregationen, CTEs und Window Functions in SQL Server.">
+  <meta property="og:url" content="https://sarwar-siyam.github.io/ProWebsite/projekte/covid-analyse.html">
+  <meta property="og:image" content="https://sarwar-siyam.github.io/ProWebsite/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sarwar-siyam.github.io/ProWebsite/og-image.png">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="preload" href="../fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=20261130">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Siyam Aghbar</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptmenue">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menü</span>
+      </button>
+      <nav id="hauptmenue" class="nav-menu" aria-label="Hauptnavigation">
+        <a href="../index.html">Start</a>
+        <a href="../projekte.html" aria-current="page">Projekte</a>
+        <a href="../leistungen.html">Leistungen</a>
+        <a href="../arbeitgeber.html">Für Arbeitgeber</a>
+        <a href="../ueber-mich.html">Über mich</a>
+        <a href="../kontakt.html">Kontakt</a>
+        <a href="../assets/Lebenslauf_Siyam_Aghbar.pdf" class="btn btn-primary btn-sm nav-cv">Lebenslauf (PDF)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="page-hero project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Brotkrumen"><a href="../index.html">Start</a> / <a href="../projekte.html">Projekte</a> / <span>SQL · SQL Server</span></nav>
+        <p class="eyebrow">SQL · SQL Server</p>
+        <h1>Explorative Analyse weltweiter COVID-19-Daten</h1>
+        <p class="lead">Infektionsraten, Sterblichkeit und Impffortschritt nach Land und Kontinent – mit Aggregationen, CTEs und Window Functions in SQL Server.</p>
+      </div>
+    </section>
+
+    <section class="section project">
+      <div class="container">
+        <figure class="figure figure-main"><img src="../assets/projekte/covid-infektionsrate.svg" alt="Balkendiagramm: Anteil der Bevölkerung mit bestätigter Infektion für ausgewählte Länder" width="1200" height="320"><figcaption>Abbildung: Balkendiagramm: Anteil der Bevölkerung mit bestätigter Infektion für ausgewählte Länder</figcaption></figure>
+      </div>
+      <div class="container project-grid">
+        <div class="project-main">
+          <section class="prose-block"><h2>Fragestellungen</h2><ol class="steps-list"><li>Wie hoch ist die Sterbewahrscheinlichkeit nach einer Infektion je Land?</li><li>Welcher Anteil der Bevölkerung war infiziert?</li><li>Wie sehen die globalen Gesamtzahlen aus?</li><li>Wie entwickelt sich der Anteil geimpfter Personen über die Zeit?</li></ol></section>
+          <section class="prose-block"><h2>Vorgehen</h2><p>Fall-, Todes- und Impfdaten habe ich über Land und Datum verknüpft und auf Länder-, Kontinent- und globaler Ebene ausgewertet. Für den Impffortschritt berechnet eine <strong>Window Function</strong> (<code>SUM … OVER (PARTITION BY … ORDER BY …)</code>) die laufende Summe der Impfungen; da dieser Wert nicht in derselben Abfrage weiterverwendet werden kann, liegt die Berechnung in einem <strong>CTE</strong>.</p></section>
+          <section class="prose-block"><h2>Kennzahlen</h2><ul class="facts-list"><li><strong>150.574.977</strong> gemeldete Fälle weltweit</li><li><strong>3.180.206</strong> gemeldete Todesfälle</li><li><strong>2,11 %</strong> globale Sterblichkeit (Todesfälle ÷ Fälle)</li></ul></section>
+          <section class="prose-block"><h2>Mein Beitrag</h2><ul class="check-list"><li>Fall-, Todes- und Impfdaten verknüpft und analysiert</li><li>Kennzahlen auf Länder-, Kontinent- und globaler Ebene berechnet</li><li>Laufende Summen mit Window Functions und CTEs umgesetzt</li></ul></section>
+
+        </div>
+        <aside class="project-side">
+          <div class="result-box">
+            <p class="result-number">2,11 %</p>
+            <p>globale Sterblichkeit bei 150.574.977 gemeldeten Fällen und 3.180.206 Todesfällen im Datensatz.</p>
+          </div>
+          <dl class="facts">
+            <div><dt>Rolle</dt><dd>Eigenes Projekt</dd></div>
+            <div><dt>Kontext</dt><dd>SQL Server · T-SQL · SSMS</dd></div>
+            <div><dt>Technologien</dt><dd><ul class="tags"><li>SQL Server</li><li>T-SQL</li><li>SSMS</li><li>Aggregation</li><li>CTEs</li><li>Window Functions</li><li>JOINs</li></ul></dd></div>
+          </dl>
+          <a class="btn btn-ghost btn-block" href="https://github.com/sarwar-siyam/sql_projekte" target="_blank" rel="noopener">Code auf GitHub →</a>
+        </aside>
+      </div>
+    </section>
+
+    <nav class="container project-nav" aria-label="Weitere Projekte">
+      <a href="jobmarkt-analyse.html"><span>← Vorheriges Projekt</span>Arbeitsmarktanalyse für Data Analysts mit PostgreSQL</a>
+      <a href="datenbereinigung.html" class="next"><span>Nächstes Projekt →</span>Datenbereinigung von Immobiliendaten in SQL Server</a>
+    </nav>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <div><h2>Interesse an einer ähnlichen Lösung?</h2><p>Sprechen Sie mich an – für ein Projekt oder eine Stelle in Ihrem Datenteam.</p></div>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="../kontakt.html">Kontakt aufnehmen</a>
+          <a class="btn btn-outline-light" href="../assets/Lebenslauf_Siyam_Aghbar.pdf">Lebenslauf (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-name">Siyam Aghbar</p>
+        <p>Data Engineer · Azure Databricks, Microsoft Fabric &amp; Power BI<br>Frankfurt / Rhein-Main</p>
+      </div>
+      <nav class="footer-col" aria-label="Seiten">
+        <a href="../projekte.html">Projekte</a>
+        <a href="../leistungen.html">Leistungen</a>
+        <a href="../arbeitgeber.html">Für Arbeitgeber</a>
+        <a href="../ueber-mich.html">Über mich</a>
+        <a href="../kontakt.html">Kontakt</a>
+      </nav>
+      <nav class="footer-col" aria-label="Rechtliches und Profile">
+        <a href="../impressum.html">Impressum</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="https://www.linkedin.com/in/siyam-aghbar-1a1a46248/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/sarwar-siyam" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">© 2026 Siyam Aghbar</div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.querySelector('.nav-toggle');
+      var menu = document.getElementById('hauptmenue');
+      btn.addEventListener('click', function () {
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        menu.classList.toggle('open', !open);
+      });
+    })();
+  </script>
+</body>
+</html>

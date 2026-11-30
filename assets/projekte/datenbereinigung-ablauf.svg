@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 248" role="img" aria-label="Schaubild: Bereinigungsschritte in SQL Server">
+<style>
+  .bg{fill:#ffffff} .box{fill:#f5f7fa;stroke:#cbd5e1;stroke-width:1.5}
+  .t{fill:#0f172a;font:700 17px Inter,Arial,sans-serif} .s{fill:#475569;font:500 13.5px Inter,Arial,sans-serif}
+  .cap{fill:#475569;font:600 13px Inter,Arial,sans-serif;letter-spacing:.04em}
+  .arrow{stroke:#94a3b8;stroke-width:2.2;fill:none} .head{fill:#94a3b8}
+  .band{fill:#eff4ff;stroke:#bfdbfe} .bandt{fill:#1d4ed8;font:600 14px Inter,Arial,sans-serif}
+  .bar{fill:#2563eb} .bar2{fill:#93c5fd} .lbl{fill:#0f172a;font:600 14px Inter,Arial,sans-serif}
+  .val{fill:#0f172a;font:700 14px Inter,Arial,sans-serif} .grid{stroke:#e2e8f0}
+  .title{fill:#0f172a;font:800 18px Inter,Arial,sans-serif} .note{fill:#64748b;font:500 12.5px Inter,Arial,sans-serif}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0b1120} .box{fill:#111827;stroke:#334155} .t,.lbl,.val,.title{fill:#e5e7eb} .s,.cap,.note{fill:#9ca3af}
+    .arrow{stroke:#64748b} .head{fill:#64748b} .band{fill:#172554;stroke:#1e3a8a} .bandt{fill:#93c5fd}
+    .bar{fill:#60a5fa} .bar2{fill:#1e40af} .grid{stroke:#1f2937}
+  }
+</style>
+<rect class="bg" width="1320" height="248" rx="16"/>
+<text class="cap" x="28" y="38">SCHAUBILD: BEREINIGUNGSSCHRITTE IN SQL SERVER</text>
+<rect class="box" x="28.0" y="64" width="182.3" height="150" rx="12"/>
+<text class="t" x="44.0" y="102">Datum</text>
+<text class="s" x="44.0" y="130">CONVERT</text>
+<text class="s" x="44.0" y="152">Uhrzeit entfernen</text>
+<line class="arrow" x1="215.3" y1="139.0" x2="235.3" y2="139.0"/>
+<polygon class="head" points="239.3,139.0 231.3,133.0 231.3,145.0"/>
+<rect class="box" x="244.3" y="64" width="182.3" height="150" rx="12"/>
+<rect x="244.3" y="64" width="182.3" height="6" rx="3" fill="#b0753c"/>
+<text class="t" x="260.3" y="102">Adressen</text>
+<text class="s" x="260.3" y="130">Self-Join + ISNULL</text>
+<text class="s" x="260.3" y="152">Lücken füllen</text>
+<line class="arrow" x1="431.7" y1="139.0" x2="451.7" y2="139.0"/>
+<polygon class="head" points="455.7,139.0 447.7,133.0 447.7,145.0"/>
+<rect class="box" x="460.7" y="64" width="182.3" height="150" rx="12"/>
+<rect x="460.7" y="64" width="182.3" height="6" rx="3" fill="#94a3b8"/>
+<text class="t" x="476.7" y="102">Aufteilen</text>
+<text class="s" x="476.7" y="130">SUBSTRING,</text>
+<text class="s" x="476.7" y="152">CHARINDEX,</text>
+<text class="s" x="476.7" y="174">PARSENAME</text>
+<line class="arrow" x1="648.0" y1="139.0" x2="668.0" y2="139.0"/>
+<polygon class="head" points="672.0,139.0 664.0,133.0 664.0,145.0"/>
+<rect class="box" x="677.0" y="64" width="182.3" height="150" rx="12"/>
+<rect x="677.0" y="64" width="182.3" height="6" rx="3" fill="#94a3b8"/>
+<text class="t" x="693.0" y="102">Vereinheitlichen</text>
+<text class="s" x="693.0" y="130">CASE WHEN</text>
+<text class="s" x="693.0" y="152">Y/N → Yes/No</text>
+<line class="arrow" x1="864.3" y1="139.0" x2="884.3" y2="139.0"/>
+<polygon class="head" points="888.3,139.0 880.3,133.0 880.3,145.0"/>
+<rect class="box" x="893.3" y="64" width="182.3" height="150" rx="12"/>
+<rect x="893.3" y="64" width="182.3" height="6" rx="3" fill="#d4a017"/>
+<text class="t" x="909.3" y="102">Duplikate</text>
+<text class="s" x="909.3" y="130">ROW_NUMBER()</text>
+<text class="s" x="909.3" y="152">OVER (PARTITION BY)</text>
+<line class="arrow" x1="1080.7" y1="139.0" x2="1100.7" y2="139.0"/>
+<polygon class="head" points="1104.7,139.0 1096.7,133.0 1096.7,145.0"/>
+<rect class="box" x="1109.7" y="64" width="182.3" height="150" rx="12"/>
+<rect x="1109.7" y="64" width="182.3" height="6" rx="3" fill="#2563eb"/>
+<text class="t" x="1125.7" y="102">Aufräumen</text>
+<text class="s" x="1125.7" y="130">DROP COLUMN</text>
+<text class="s" x="1125.7" y="152">nicht benötigter Felder</text>
+</svg>
